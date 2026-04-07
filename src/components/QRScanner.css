@@ -1,0 +1,88 @@
+.qr-scanner { width: 100%; }
+
+/* ── Camera frame ── */
+.scanner-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  background: #000;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+/* html5-qrcode video element fills the frame */
+.scanner-inner {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Hide the default html5-qrcode UI (we build our own) */
+#qr-reader-container > img { display: none; }
+#qr-reader-container__dashboard { display: none !important; }
+#qr-reader-container__scan_region img { display: none; }
+#qr-reader-container video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+/* ── Overlay (before camera starts) ── */
+.scanner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-radius: var(--radius-lg);
+  z-index: 2;
+}
+
+.scanner-icon { font-size: 52px; }
+
+.scanner-hint {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+}
+
+/* ── Animated corner guides ── */
+.scanner-corners {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.corner {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-color: var(--accent);
+  border-style: solid;
+  border-width: 0;
+  animation: pulse 2s ease infinite;
+}
+
+.corner-tl { top: 20px; left: 20px; border-top-width: 3px; border-left-width: 3px; border-radius: 4px 0 0 0; }
+.corner-tr { top: 20px; right: 20px; border-top-width: 3px; border-right-width: 3px; border-radius: 0 4px 0 0; }
+.corner-bl { bottom: 20px; left: 20px; border-bottom-width: 3px; border-left-width: 3px; border-radius: 0 0 0 4px; }
+.corner-br { bottom: 20px; right: 20px; border-bottom-width: 3px; border-right-width: 3px; border-radius: 0 0 4px 0; }
+
+/* ── Error box ── */
+.scanner-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: rgba(233, 69, 96, 0.12);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--accent);
+  line-height: 1.5;
+}

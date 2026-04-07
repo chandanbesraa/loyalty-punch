@@ -1,0 +1,67 @@
+.bottom-nav {
+  display: flex;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  position: sticky;
+  bottom: 0;
+  z-index: 100;
+}
+
+.nav-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  padding: 10px 0 8px;
+  cursor: pointer;
+  transition: color var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.nav-tab-icon-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.nav-tab-icon {
+  font-size: 22px;
+  display: block;
+  transition: transform var(--transition);
+}
+
+.nav-tab-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+/* Active state */
+.nav-tab.active {
+  color: var(--accent);
+}
+
+.nav-tab.active .nav-tab-icon {
+  transform: translateY(-2px);
+}
+
+/* Reward badge */
+.nav-badge {
+  position: absolute;
+  top: -4px;
+  right: -8px;
+  background: var(--gold);
+  color: var(--bg-primary);
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3px;
+}

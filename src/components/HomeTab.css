@@ -1,0 +1,173 @@
+/* ============================================================
+   HOME TAB — Dashboard styles
+   ============================================================ */
+
+/* ── Stats Grid ── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-icon  { font-size: 22px; margin-bottom: 2px; }
+.stat-value { font-size: 30px; font-weight: 700; color: var(--text-primary); line-height: 1; }
+.stat-label { font-size: 11px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.8px; }
+
+/* Colored accent on value */
+.stat-card-accent  .stat-value { color: var(--accent); }
+.stat-card-gold    .stat-value { color: var(--gold); }
+.stat-card-success .stat-value { color: var(--success); }
+.stat-card-info    .stat-value { color: var(--info); }
+
+/* ── Reward Alert Banner ── */
+.reward-alert {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(245, 166, 35, 0.1);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  animation: fadeSlideUp 0.3s ease both;
+}
+
+.reward-alert-icon  { font-size: 28px; flex-shrink: 0; }
+.reward-alert-title { font-size: 14px; font-weight: 700; color: var(--gold); }
+.reward-alert-sub   { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+
+/* ── Milestone Info Bar ── */
+.milestone-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.milestone-info strong { color: var(--text-primary); }
+.milestone-icon { font-size: 20px; flex-shrink: 0; }
+.milestone-text { line-height: 1.4; }
+
+/* ── Customer Row (used in HomeTab + CustomersTab) ── */
+.customer-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background var(--transition);
+  border-radius: var(--radius-sm);
+}
+
+.customer-row:last-child { border-bottom: none; }
+
+.customer-row:hover {
+  background: var(--bg-card2);
+  margin: 0 -8px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.customer-row-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.customer-row-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.customer-row-meta {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.customer-row-right {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+/* ── Activity List ── */
+.activity-list { display: flex; flex-direction: column; }
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.activity-item:last-child { border-bottom: none; }
+
+.activity-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-scan   { background: var(--accent); }
+.dot-reward { background: var(--gold); }
+.dot-reset  { background: var(--text-dim); }
+.dot-join   { background: var(--success); }
+
+.activity-note {
+  flex: 1;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.activity-time {
+  font-size: 11px;
+  color: var(--text-dim);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Empty State ── */
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  animation: fadeSlideUp 0.4s ease both;
+}
+
+.empty-icon  { font-size: 56px; display: block; margin-bottom: 14px; }
+.empty-title { font-size: 18px; font-weight: 700; color: var(--text-primary); margin-bottom: 8px; }
+.empty-sub   { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }

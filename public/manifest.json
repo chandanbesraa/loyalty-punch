@@ -1,0 +1,10 @@
+{
+  "short_name": "LoyaltyPunch",
+  "name": "LoyaltyPunch — Customer Rewards",
+  "description": "Track customer purchases and reward loyalty",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a1a2e",
+  "background_color": "#0d0d1a",
+  "orientation": "portrait"
+}

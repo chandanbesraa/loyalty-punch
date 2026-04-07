@@ -1,0 +1,51 @@
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 14px;
+}
+
+/* Variants */
+.card-accent  { border-color: var(--border-accent);  background: color-mix(in srgb, var(--bg-card) 95%, var(--accent)); }
+.card-gold    { border-color: var(--border-gold);    background: color-mix(in srgb, var(--bg-card) 95%, var(--gold)); }
+.card-success { border-color: var(--border-success); background: color-mix(in srgb, var(--bg-card) 95%, var(--success)); }
+
+.card-clickable {
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card-clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-clickable:active {
+  transform: scale(0.98);
+}
+
+/* Section header inside cards */
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.section-subtitle {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.section-action {
+  flex-shrink: 0;
+}

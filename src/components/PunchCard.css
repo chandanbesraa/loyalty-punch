@@ -1,0 +1,61 @@
+/* ── Punch Dot Grid ── */
+.punch-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.punch {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.punch-empty {
+  border: 2px solid var(--border);
+  color: transparent;
+  background: var(--bg-surface);
+}
+
+.punch-filled {
+  background: var(--accent);
+  border: 2px solid var(--accent);
+  color: #fff;
+  animation: popIn 0.3s ease both;
+}
+
+.punch-reward {
+  background: var(--gold);
+  border: 2px solid var(--gold);
+  color: var(--bg-primary);
+  animation: popIn 0.3s ease both;
+}
+
+/* ── Slim Progress Bar ── */
+.progress-bar-track {
+  height: 5px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: var(--radius-pill);
+  transition: width 0.5s ease;
+}
+
+.progress-bar-reward {
+  background: var(--gold);
+}

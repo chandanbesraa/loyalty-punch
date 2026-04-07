@@ -1,0 +1,191 @@
+/* ── Header ── */
+.csheet-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.csheet-info { flex: 1; min-width: 0; }
+
+.csheet-name {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.csheet-meta {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* ── Sections ── */
+.csheet-section {
+  margin-bottom: 18px;
+}
+
+.csheet-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.csheet-id-text {
+  font-size: 10px;
+  color: var(--text-dim);
+  text-align: center;
+  word-break: break-all;
+  margin-top: -6px;
+}
+
+/* ── Progress ── */
+.csheet-progress-wrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+}
+
+.csheet-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.csheet-count {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.csheet-count-gold { color: var(--gold); }
+
+/* ── Stats Row ── */
+.csheet-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.csheet-stat {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  text-align: center;
+}
+
+.csheet-stat-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.csheet-stat-label {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── Actions ── */
+.csheet-actions {
+  margin-bottom: 20px;
+}
+
+/* ── History ── */
+.csheet-history {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.csheet-history-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.csheet-history-item:last-child { border-bottom: none; }
+
+.csheet-history-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-scan   { background: var(--accent); }
+.dot-reward { background: var(--gold); }
+.dot-reset  { background: var(--text-dim); }
+.dot-join   { background: var(--success); }
+
+.csheet-history-note {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.csheet-history-time {
+  font-size: 11px;
+  color: var(--text-dim);
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+/* ── Danger Zone ── */
+.csheet-danger-zone {
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  margin-top: 4px;
+}
+
+.csheet-delete-btn {
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  font-size: 13px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  padding: 8px 0;
+  transition: color var(--transition);
+}
+
+.csheet-delete-btn:hover { color: var(--accent); }
+
+.csheet-confirm-delete {
+  background: rgba(233,69,96,0.08);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-md);
+  padding: 14px;
+}
+
+.csheet-confirm-delete p {
+  font-size: 13px;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.csheet-confirm-btns {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}

@@ -1,0 +1,149 @@
+/* ============================================================
+   HISTORY TAB — Activity log
+   ============================================================ */
+
+/* ── Summary Stats ── */
+.history-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.history-stat {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  transition: transform var(--transition);
+}
+
+.history-stat:hover { transform: translateY(-2px); }
+
+.history-stat-icon  { font-size: 18px; }
+.history-stat-value { font-size: 20px; font-weight: 700; color: var(--text-primary); line-height: 1; }
+.history-stat-label { font-size: 10px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.6px; }
+
+/* Color accents */
+.history-stat-accent  .history-stat-value { color: var(--accent); }
+.history-stat-gold    .history-stat-value { color: var(--gold); }
+.history-stat-success .history-stat-value { color: var(--success); }
+.history-stat-neutral .history-stat-value { color: var(--text-secondary); }
+
+/* ── Filter Pills ── */
+.history-filters {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.history-filter-pill {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: var(--radius-pill);
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+
+.history-filter-pill:hover {
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.history-filter-pill.active {
+  background: rgba(233, 69, 96, 0.12);
+  border-color: var(--border-accent);
+  color: var(--accent);
+}
+
+/* ── Day Group ── */
+.history-day-group {
+  margin-bottom: 6px;
+  animation: fadeSlideUp 0.3s ease both;
+}
+
+.history-day-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0 2px;
+  margin-bottom: 6px;
+}
+
+/* ── Event Row ── */
+.history-event {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.history-event:last-child { border-bottom: none; }
+
+/* Colored dot */
+.history-event-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-scan   { background: var(--accent); }
+.dot-reward { background: var(--gold); }
+.dot-reset  { background: var(--text-dim); }
+.dot-join   { background: var(--success); }
+
+/* Event type icon */
+.history-event-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+  width: 24px;
+  text-align: center;
+}
+
+/* Note + timestamp */
+.history-event-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.history-event-note {
+  font-size: 13px;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+
+.history-event-time {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+
+/* ── Empty State ── */
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  animation: fadeSlideUp 0.4s ease both;
+}
+
+.empty-icon  { font-size: 56px; display: block; margin-bottom: 14px; }
+.empty-title { font-size: 18px; font-weight: 700; color: var(--text-primary); margin-bottom: 8px; }
+.empty-sub   { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
